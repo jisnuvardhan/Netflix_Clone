@@ -27,10 +27,11 @@ Built and adapted for a portfolio by [Jisnu Vardhan](https://github.com/jisnuvar
 ## Screenshots
 
 Add your own local screenshots here after running the application with a TMDB key. The original project screenshot and demo GIF were intentionally removed because they represented the previous project branding.
+<img width="1920" height="1200" alt="CineScope - Movies" src="https://github.com/user-attachments/assets/0121c32f-a6fa-4ef7-a75a-1d3c2483badc" />
+<img width="1920" height="1200" alt="CineScope - Home Page" src="https://github.com/user-attachments/assets/ad01f5db-4958-41cc-b28b-265458ab633d" />
+<img width="1920" height="1200" alt="CineScope - 2" src="https://github.com/user-attachments/assets/80c7ad3d-2aed-4d87-ad65-270c340dae63" />
+<img width="1920" height="1200" alt="CineScope - 1" src="https://github.com/user-attachments/assets/83bdecb8-77ed-475b-879b-3982350727ce" />
 
-## Live demo
-
-**Deployment placeholder:** add the production URL here after deploying your own copy.
 
 ## Installation
 
