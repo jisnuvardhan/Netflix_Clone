@@ -2,8 +2,8 @@
 
 ## Reporting a Vulnerability
 
-If you discover a potential security vulnerability in TuneFlow, please report
-it privately rather than publicly disclosing the issue.
+If you discover a potential security vulnerability in CineScope, please
+report it privately rather than publicly disclosing the issue.
 
 Please include:
 
@@ -17,7 +17,7 @@ and addressed.
 
 ## Supported Version
 
-The latest public release of TuneFlow is the primary supported version.
+The latest public release of CineScope is the primary supported version.
 
 ## Responsible Disclosure
 
@@ -29,7 +29,7 @@ Reports will be reviewed in good faith.
 
 ## Scope
 
-This policy applies to the official TuneFlow repository maintained by
+This policy applies to the official CineScope repository maintained by
 Jisnu Vardhan.
 
 Copyright © 2026 Jisnu Vardhan.
